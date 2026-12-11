@@ -1,0 +1,35 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="gbs4_ioa5DKfZykibF35">プレイヤー</variable><variable id="_W8O.0:q=8MeBvZ.MF|:">敵</variable><variable type="KIND_SpriteKind" id="#GW_y/|LEET|LC4KYg$`">Player</variable><variable type="KIND_SpriteKind" id="slTD@)dMXm`Z:(:eP9])">Projectile</variable><variable type="KIND_SpriteKind" id="k=ly1#;CV.!^1jh$%ZR^">Food</variable><variable type="KIND_SpriteKind" id="DA[Y$[)z#}6kCexUk?6.">Enemy</variable></variables><block type="pxt-on-start" id="H!%:4zBvg1_T?K[l`Ylk" x="20" y="20"><statement name="HANDLER"><block type="function_call" id="MlFxoadT!M8*i[s8|Ngz"><mutation name="タイルマップ初期化" functionid="1K}I6@4u8ul,3|Su9q05"></mutation><next><block type="function_call" id="%6o(I12j=S1)g_;Vvxg,"><mutation name="プレイヤー初期化" functionid="XCUtYb?D$wPn}y/-O{KR"></mutation><next><block type="function_call" id="@T2A9,:o|Z-x1?)h_har"><mutation name="敵初期化" functionid="#,UV%N7~B;~8mZR|%R9h"></mutation></block></next></block></next></block></statement></block><block type="keyonevent" id="*pAYYK@$34EVm:[jNJe)" x="313" y="20"><field name="button">controller.A</field><field name="event">ControllerButtonEvent.Pressed</field><statement name="HANDLER"><block type="Sprite_blockCombine_change" id="@*J?q~vhHR`]wr78!dF5"><field name="property">Sprite.vy@set</field><value name="mySprite"><block type="variables_get" id="E^H`(niAu/bP39]0gREs"><field name="VAR" id="gbs4_ioa5DKfZykibF35">プレイヤー</field></block></value><value name="value"><shadow type="math_number" id=".8-]0?#O6*$nbYw^FXiA"><field name="NUM">-70</field></shadow></value></block></statement></block><block type="function_definition" id="jDjW,{A]i4#-tVWgi;~," x="926" y="20"><mutation name="敵初期化" functionid="#,UV%N7~B;~8mZR|%R9h"></mutation><field name="function_name">敵初期化</field><statement name="STACK"><block type="variables_set" id="Fr.b%|wu(a*b[G9YD%,B"><field name="VAR" id="_W8O.0:q=8MeBvZ.MF|:">敵</field><value name="VALUE"><shadow type="math_number" id="d9/l:Kf;b6]A,7,eWmb!"><field name="NUM">0</field></shadow><block type="spritescreate" id="E7i|Sv!/_ZT:?ZRGzP,v"><value name="kind"><shadow type="spritekind" id="H2/snf/E*0M4Sk3I8;%O"><field name="MEMBER">Enemy</field></shadow></value><value name="img"><shadow type="screen_image_picker" id="3~*Pm,z|iWw`~C`AM.sU"><field name="img">img`
+. . . . . . . . b b b b . . . . 
+. . . . b b b b 3 3 3 3 b . . . 
+. c c b b 1 1 3 3 3 3 3 b b . . 
+c c b 3 1 1 3 3 3 3 3 1 1 b . . 
+c b 3 3 3 3 3 3 3 3 3 1 1 b . . 
+f b b c c c c b 3 3 3 3 3 c . . 
+f b c c c d d d b b 3 3 3 3 c . 
+f b c b d d d d d d b b 3 3 b c 
+. c b d c d d d d d d b c 3 3 c 
+. c d d c d d d c d d c c c 3 f 
+. f d d d d d c d d d c c c b f 
+. f d b b b d d b f f c c c b f 
+. . c d d d d b d d b f b b f f 
+. . . c d d d b b d d f f f f . 
+. . . f f b b f b b b b . . . . 
+. . . f b b b f f . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value></block></value><next><block type="Sprite_blockCombine_set" id="tc=RU8PWf8l@kE}ixSqU"><field name="property">Sprite.ay@set</field><value name="mySprite"><block type="variables_get" id="8RIc{X1HNA[UKy+V?}n)"><field name="VAR" id="_W8O.0:q=8MeBvZ.MF|:">敵</field></block></value><value name="value"><shadow type="math_number" id="VN[!9Pu^ex%:NFh9(|[0"><field name="NUM">100</field></shadow></value><next><block type="Sprite_blockCombine_set" id="{LduC9i#X/.e{Tw,%#;A"><field name="property">Sprite.vx@set</field><value name="mySprite"><block type="variables_get" id="a`4@1{F2_%RNwqmXwKAz"><field name="VAR" id="_W8O.0:q=8MeBvZ.MF|:">敵</field></block></value><value name="value"><shadow type="math_number" id="D[Mz$eCtz}!3+y~q6`^@"><field name="NUM">-10</field></shadow></value><next><block type="mapplaceontile" id="lop3=s8E4Z1_{nMho{zK"><value name="sprite"><block type="variables_get" id="x5^pa_]V;GT4_}yG[s5B"><field name="VAR" id="_W8O.0:q=8MeBvZ.MF|:">敵</field></block></value><value name="loc"><shadow type="mapgettile" id="$2)@/n[Tswk`2xpt#hgx"><value name="row"><shadow type="math_number" id="Eb13Wy(k9}`0+jMtg,Ft"><field name="NUM">6</field></shadow></value><value name="col"><shadow type="math_number" id="[/SI1+~JGiTH?jw7Z%%T"><field name="NUM">7</field></shadow></value></shadow></value></block></next></block></next></block></next></block></statement></block><block type="function_definition" id="fZc@6*hCpfM/9pZl`@?G" x="20" y="372"><mutation name="タイルマップ初期化" functionid="1K}I6@4u8ul,3|Su9q05"></mutation><field name="function_name">タイルマップ初期化</field><statement name="STACK"><block type="set_current_tilemap" id="*cxoiEFstrnClVJK^W3w"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="x~T33?S[JONib}n4e3R{"><field name="tilemap">tilemap`レベル1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"レベル1"}}</data></shadow></value></block></statement></block><block type="function_definition" id="/o.(P^{iv{X!J!mm-xeY" x="483" y="372"><mutation name="プレイヤー初期化" functionid="XCUtYb?D$wPn}y/-O{KR"></mutation><field name="function_name">プレイヤー初期化</field><statement name="STACK"><block type="variables_set" id="$-yp`:WF]_-Cw),tlt||"><field name="VAR" id="gbs4_ioa5DKfZykibF35">プレイヤー</field><value name="VALUE"><shadow type="math_number" id="_j{t/1ZFayv3k2Aidn[e"><field name="NUM">0</field></shadow><block type="spritescreate" id="|bAr[{OlEoWMIdcdhY(;"><value name="kind"><shadow type="spritekind" id="Gg5{mx1ymsCPULZ4|+b^"><field name="MEMBER">Player</field></shadow></value><value name="img"><shadow type="screen_image_picker" id="4(}2{ynP:l?jIRk%(N~Z"><field name="img">img`
+. . . . . . f f f f f f . . . . 
+. . . . f f e e e e f 2 f . . . 
+. . . f f e e e e f 2 2 2 f . . 
+. . . f e e e f f e e e e f . . 
+. . . f f f f e e 2 2 2 2 e f . 
+. . . f e 2 2 2 f f f f e 2 f . 
+. . f f f f f f f e e e f f f . 
+. . f f e 4 4 e b f 4 4 e e f . 
+. . f e e 4 d 4 1 f d d e f . . 
+. . . f e e e 4 d d d d f . . . 
+. . . . f f e e 4 4 4 e f . . . 
+. . . . . 4 d d e 2 2 2 f . . . 
+. . . . . e d d e 2 2 2 f . . . 
+. . . . . f e e f 4 5 5 f . . . 
+. . . . . . f f f f f f . . . . 
+. . . . . . . f f f . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value></block></value><next><block type="Sprite_blockCombine_set" id="P~bF/YRYA@qILZ1uZOh!"><field name="property">Sprite.ay@set</field><value name="mySprite"><block type="variables_get" id="+`G9.]hSvfBT[]c50l?+"><field name="VAR" id="gbs4_ioa5DKfZykibF35">プレイヤー</field></block></value><value name="value"><shadow type="math_number" id="2?)^XJ0sAF+:27xz~ViP"><field name="NUM">100</field></shadow></value><next><block type="mapplaceontile" id="2!T_W-^B[3?OZXgAfse|"><value name="sprite"><block type="variables_get" id="C{,tIfan6L_D_LZK=H}y"><field name="VAR" id="gbs4_ioa5DKfZykibF35">プレイヤー</field></block></value><value name="loc"><shadow type="mapgettile" id="3@IT(pZ]0F4WlJnQosQ*"><value name="row"><shadow type="math_number" id="*-Q~hkhr5~J:jZcQS@oz"><field name="NUM">6</field></shadow></value><value name="col"><shadow type="math_number" id="3%2kC4FbWzt@wSJNMi*~"><field name="NUM">4</field></shadow></value></shadow></value></block></next></block></next></block></statement></block></xml>
